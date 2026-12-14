@@ -44,20 +44,30 @@ export function ProductPage({ product, offer }: ProductPageProps) {
           aria-labelledby="product-title"
           className="grid gap-8 md:grid-cols-2 md:items-center"
         >
-          <div
-            role="img"
-            aria-label={product.name}
-            className="flex aspect-square w-full items-center justify-center rounded-xl border border-[#E6DCD0] bg-gradient-to-br from-[#F3E9DC] to-[#E2CEB5] p-6"
-          >
-            <div className="text-center">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#6E472B]">
-                Daily Brew
-              </p>
-              <p className="mt-2 text-lg font-bold text-[#2C1A12]">
-                {product.name}
-              </p>
+          {product.images.length > 0 ? (
+            <div className="overflow-hidden rounded-xl border border-[#E6DCD0] bg-[#F3E9DC]">
+              <img
+                src={product.images[0]}
+                alt={product.name}
+                className="aspect-square w-full object-cover"
+              />
             </div>
-          </div>
+          ) : (
+            <div
+              role="img"
+              aria-label={product.name}
+              className="flex aspect-square w-full items-center justify-center rounded-xl border border-[#E6DCD0] bg-gradient-to-br from-[#F3E9DC] to-[#E2CEB5] p-6"
+            >
+              <div className="text-center">
+                <p className="text-xs font-semibold uppercase tracking-widest text-[#6E472B]">
+                  Daily Brew
+                </p>
+                <p className="mt-2 text-lg font-bold text-[#2C1A12]">
+                  {product.name}
+                </p>
+              </div>
+            </div>
+          )}
 
           <div className="flex flex-col gap-4">
             <h1

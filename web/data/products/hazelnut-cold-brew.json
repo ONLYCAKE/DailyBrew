@@ -5,7 +5,7 @@
   "price": 590,
   "mrp": 650,
   "currency": "INR",
-  "images": [],
+  "images": ["/images/hazelnut-cold-brew.jpg"],
   "benefits": [
     {
       "title": "Nutty, Dessert-Like Aroma",

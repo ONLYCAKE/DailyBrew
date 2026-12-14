@@ -5,7 +5,7 @@
   "price": 540,
   "mrp": 600,
   "currency": "INR",
-  "images": [],
+  "images": ["/images/classic-cold-brew.jpg"],
   "benefits": [
     {
       "title": "Slow-Steeped Smoothness",
