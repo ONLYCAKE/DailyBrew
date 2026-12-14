@@ -6,3 +6,7 @@ python-dotenv
 
 # Official Google Gemini Python SDK
 google-genai
+
+# HTTP API server for Render deployment
+fastapi
+uvicorn[standard]
