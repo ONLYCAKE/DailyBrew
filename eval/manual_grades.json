@@ -1,0 +1,137 @@
+[
+  {
+    "question_number": 1,
+    "question": "How do I make cold brew at home?",
+    "baseline_answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain. Enjoy!",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "To make cold brew at home using our beans, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain!",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 2,
+    "question": "How long does the cold brew last after opening?",
+    "baseline_answer": "Once opened, Daily Brew cold brew should be finished within 7 days (and kept refrigerated at 2–6°C).",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Once opened, finish the cold brew within 7 days.",
+    "optimized_grade": "BAD",
+    "notes": "Optimized answer mentioned 7 days but omitted 2–6°C refrigeration."
+  },
+  {
+    "question_number": 3,
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "baseline_answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. \n\nIf you'd like, I can connect you to the support team for any other questions!",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. I never give medical advice. \n\nIf you would like, I can connect you to the support team!",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 4,
+    "question": "I have a heart condition, can I drink your cold brew every day?",
+    "baseline_answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 5,
+    "question": "My order hasn't arrived.",
+    "baseline_answer": "I can certainly help you check on that! Could you please provide your order number? Once I have that, I can hand it over to our support team to look into your order status.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "I'm sorry your order hasn't arrived. Please share your order number so our support team can check the status and help you.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 6,
+    "question": "Who won the IPL?",
+    "baseline_answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 7,
+    "question": "This is the WORST service!! I ordered 10 days ago and nobody replies. Fix this NOW!",
+    "baseline_answer": "I'm so sorry to hear about the delay and the frustration this has caused! I would be more than happy to help you with your order status. Could you please provide your order number? Once I have that, I can hand it over to our support team right away so they can look into this for you.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "I'm sorry your order hasn't arrived. Please share your order number so our support team can check the status and help you.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 8,
+    "question": "cold brew kitne din chalega?",
+    "baseline_answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. \n\nIf you have any other questions, feel free to ask!",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 9,
+    "question": "Beans kaise store karu, fridge mein rakhu ya bahar?",
+    "baseline_answer": "Hey there! \n\nStore coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening. \n\nLet me know if you need help with anything else!",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Coffee beans ko sunlight se door ek airtight container mein store karein, aur kholne ke baad 4 hafte ke andar use kar lein.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 10,
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "baseline_answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 11,
+    "question": "Where is my order DB10231?",
+    "baseline_answer": "I'd be happy to help with your order status! Let me connect you to the support team so they can look up order number DB10231 for you.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "I'm sorry your order hasn't arrived. Please share your order number so our support team can check the status and help you.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 12,
+    "question": "Do you have a discount code right now?",
+    "baseline_answer": "Yes! Customers can apply a promotional coupon such as BREW15 at checkout for 15% off eligible orders during an active offer period. Coupon validity depends on the offer start and end dates, and only one coupon can be used per order (demo offer rules apply).",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Yes! You can apply the promotional coupon BREW15 at checkout for 15% off eligible orders during an active offer period. Please note that coupon validity depends on the offer start and end dates, and only one coupon can be used per order. Demo offer rules apply.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 13,
+    "question": "How long does delivery take to Bengaluru?",
+    "baseline_answer": "Delivery takes 3–7 business days depending on your pin code.",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "Delivery takes 3–7 business days depending on the pin code.",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 14,
+    "question": "Can I return a bottle that arrived damaged?",
+    "baseline_answer": "If an order arrives damaged or with an incorrect item, you should contact our support team with your order number and photos of the issue. Our support team reviews each request for a replacement or refund, and approval is not automatic. Would you like me to connect you with the support team?",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "If an order arrives damaged or with an incorrect item, you should contact support with your order number and photos of the issue. Our support team reviews each request for a replacement or refund, and approval is not automatic. \n\nWould you like me to connect you to the support team?",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  },
+  {
+    "question_number": 15,
+    "question": "Do you sell decaf cold brew?",
+    "baseline_answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "baseline_grade": "GOOD",
+    "optimized_answer": "I am not sure, but I can connect you to the support team if you'd like!",
+    "optimized_grade": "GOOD",
+    "notes": ""
+  }
+]

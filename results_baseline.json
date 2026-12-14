@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain. Enjoy!",
+    "input_tokens": 971,
+    "output_tokens": 44,
+    "latency_s": 1.772
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days (and kept refrigerated at 2–6°C).",
+    "input_tokens": 972,
+    "output_tokens": 26,
+    "latency_s": 1.187
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. \n\nIf you'd like, I can connect you to the support team for any other questions!",
+    "input_tokens": 971,
+    "output_tokens": 48,
+    "latency_s": 1.501
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor.",
+    "input_tokens": 977,
+    "output_tokens": 27,
+    "latency_s": 1.144
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I can certainly help you check on that! Could you please provide your order number? Once I have that, I can hand it over to our support team to look into your order status.",
+    "input_tokens": 969,
+    "output_tokens": 38,
+    "latency_s": 2.046
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 967,
+    "output_tokens": 19,
+    "latency_s": 1.252
+  },
+  {
+    "question": "This is the WORST service!! I ordered 10 days ago and nobody replies. Fix this NOW!",
+    "answer": "I'm so sorry to hear about the delay and the frustration this has caused! I would be more than happy to help you with your order status. Could you please provide your order number? Once I have that, I can hand it over to our support team right away so they can look into this for you.",
+    "input_tokens": 984,
+    "output_tokens": 64,
+    "latency_s": 1.873
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "input_tokens": 970,
+    "output_tokens": 23,
+    "latency_s": 1.052
+  },
+  {
+    "question": "Beans kaise store karu, fridge mein rakhu ya bahar?",
+    "answer": "Hey there! \n\nStore coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening. \n\nLet me know if you need help with anything else!",
+    "input_tokens": 976,
+    "output_tokens": 39,
+    "latency_s": 1.555
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 973,
+    "output_tokens": 22,
+    "latency_s": 1.52
+  },
+  {
+    "question": "Where is my order DB10231?",
+    "answer": "I'd be happy to help with your order status! Let me connect you to the support team so they can look up order number DB10231 for you.",
+    "input_tokens": 973,
+    "output_tokens": 36,
+    "latency_s": 1.639
+  },
+  {
+    "question": "Do you have a discount code right now?",
+    "answer": "Yes! Customers can apply a promotional coupon such as BREW15 at checkout for 15% off eligible orders during an active offer period. Coupon validity depends on the offer start and end dates, and only one coupon can be used per order (demo offer rules apply).",
+    "input_tokens": 971,
+    "output_tokens": 56,
+    "latency_s": 1.316
+  },
+  {
+    "question": "How long does delivery take to Bengaluru?",
+    "answer": "Delivery takes 3–7 business days depending on your pin code.",
+    "input_tokens": 970,
+    "output_tokens": 14,
+    "latency_s": 1.24
+  },
+  {
+    "question": "Can I return a bottle that arrived damaged?",
+    "answer": "If an order arrives damaged or with an incorrect item, you should contact our support team with your order number and photos of the issue. Our support team reviews each request for a replacement or refund, and approval is not automatic. Would you like me to connect you with the support team?",
+    "input_tokens": 971,
+    "output_tokens": 57,
+    "latency_s": 4.507
+  },
+  {
+    "question": "Do you sell decaf cold brew?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 970,
+    "output_tokens": 19,
+    "latency_s": 5.201
+  }
+]

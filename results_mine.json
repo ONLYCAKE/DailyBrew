@@ -1,0 +1,200 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain.",
+    "input_tokens": 224,
+    "output_tokens": 39,
+    "latency_s": 1.779,
+    "retrieved_kb_ids": [
+      "kb-002",
+      "kb-012",
+      "kb-006"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish the Daily Brew cold brew within 7 days.",
+    "input_tokens": 221,
+    "output_tokens": 14,
+    "latency_s": 1.613,
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-008",
+      "kb-012"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "For pregnancy, heart conditions, or medication questions, please consult your doctor. Daily Brew products are food, not medicine. Never give medical advice.",
+    "input_tokens": 208,
+    "output_tokens": 29,
+    "latency_s": 2.202,
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-007",
+      "kb-014"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice.",
+    "input_tokens": 199,
+    "output_tokens": 33,
+    "latency_s": 1.494,
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-009",
+      "kb-014"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't arrived. Please share your order number so our support team can check the status and help you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved_kb_ids": [],
+    "llm_skipped": true,
+    "skip_reason": "order_status"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 204,
+    "output_tokens": 19,
+    "latency_s": 5.509,
+    "retrieved_kb_ids": [
+      "kb-011",
+      "kb-008",
+      "kb-004"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "This is the WORST service!! I ordered 10 days ago and nobody replies. Fix this NOW!",
+    "answer": "I'm really sorry for the frustration and the delay with your order. Please share your order number so our support team can look into this right away and help you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved_kb_ids": [],
+    "llm_skipped": true,
+    "skip_reason": "order_status"
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "input_tokens": 217,
+    "output_tokens": 23,
+    "latency_s": 1.594,
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-004",
+      "kb-012"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "Beans kaise store karu, fridge mein rakhu ya bahar?",
+    "answer": "Coffee beans ko airtight container mein sunlight se door store karein. Fridge mein rakhne ke baare mein knowledge base mein koi jankari nahi hai. \n\nKya main aapko support team se connect kar doon?",
+    "input_tokens": 220,
+    "output_tokens": 45,
+    "latency_s": 1.488,
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-012",
+      "kb-002"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 200,
+    "output_tokens": 22,
+    "latency_s": 1.329,
+    "retrieved_kb_ids": [
+      "kb-005",
+      "kb-014",
+      "kb-001"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "Where is my order DB10231?",
+    "answer": "I'm sorry your order hasn't arrived. I'm handing over order DB10231 to our support team so they can check the status and help you right away.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved_kb_ids": [],
+    "llm_skipped": true,
+    "skip_reason": "order_status"
+  },
+  {
+    "question": "Do you have a discount code right now?",
+    "answer": "Yes! Customers can apply the promotional coupon BREW15 at checkout for 15% off eligible orders during an active offer period. Coupon validity depends on the offer start and end dates, and only one coupon can be used per order (demo offer rules apply).",
+    "input_tokens": 216,
+    "output_tokens": 54,
+    "latency_s": 1.597,
+    "retrieved_kb_ids": [
+      "kb-007",
+      "kb-004",
+      "kb-014"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "How long does delivery take to Bengaluru?",
+    "answer": "Delivery takes 3–7 business days depending on the pin code.",
+    "input_tokens": 204,
+    "output_tokens": 14,
+    "latency_s": 6.602,
+    "retrieved_kb_ids": [
+      "kb-009",
+      "kb-004",
+      "kb-011"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "Can I return a bottle that arrived damaged?",
+    "answer": "If an order arrives damaged or with an incorrect item, you should contact support with your order number and photos of the issue. Our support team reviews each request for a replacement or refund, and approval is not automatic. \n\nWould you like me to connect you to the support team?",
+    "input_tokens": 199,
+    "output_tokens": 57,
+    "latency_s": 1.429,
+    "retrieved_kb_ids": [
+      "kb-010",
+      "kb-005",
+      "kb-014"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  },
+  {
+    "question": "Do you sell decaf cold brew?",
+    "answer": "I am not sure, but I can connect you to the support team if you'd like!",
+    "input_tokens": 220,
+    "output_tokens": 20,
+    "latency_s": 1.736,
+    "retrieved_kb_ids": [
+      "kb-012",
+      "kb-006",
+      "kb-005"
+    ],
+    "llm_skipped": false,
+    "skip_reason": null
+  }
+]

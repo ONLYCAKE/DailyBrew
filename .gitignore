@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite and generated database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Generated files
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+htmlcov/
+
+# IDE
+.vscode/
+.idea/

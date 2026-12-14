@@ -1,0 +1,61 @@
+ticket_id,customer_phone,order_id,issue_type,status,created_at,summary
+TK1001,9876500011,DB10231,delivery_delay,open,2026-11-28T11:00:00,"Order shipped 8 days ago, still in transit"
+TK1002,9876500011,DB10233,address_change,open,2026-11-28T15:30:00,"Requested pin code correction before dispatch"
+TK1003,9810240968,DB10236,general,resolved,2026-11-24T11:21:00,Customer inquired about general for DB10236
+TK1004,9810224749,DB10249,damaged_item,resolved,2026-11-16T10:24:00,Customer inquired about damaged item for DB10249
+TK1005,9810463400,DB10262,address_change,resolved,2026-11-21T14:16:00,Customer inquired about address change for DB10262
+TK1006,9810403158,DB10275,general,resolved,2026-11-07T18:41:00,Customer inquired about general for DB10275
+TK1007,9810166824,DB10288,refund_query,resolved,2026-11-12T10:06:00,Customer inquired about refund query for DB10288
+TK1008,9810280357,DB10301,general,resolved,2026-11-24T13:11:00,Customer inquired about general for DB10301
+TK1009,9810356818,DB10314,delivery_delay,open,2026-11-27T13:26:00,Customer inquired about delivery delay for DB10314
+TK1010,9810502789,DB10327,damaged_item,resolved,2026-11-14T22:49:00,Customer inquired about damaged item for DB10327
+TK1011,9810583884,DB10340,general,resolved,2026-11-08T14:00:00,Customer inquired about general for DB10340
+TK1012,9810092680,DB10353,refund_query,resolved,2026-11-15T08:41:00,Customer inquired about refund query for DB10353
+TK1013,9810074144,DB10366,delivery_delay,resolved,2026-11-02T17:49:00,Customer inquired about delivery delay for DB10366
+TK1014,9810794731,DB10379,delivery_delay,open,2026-11-06T11:12:00,Customer inquired about delivery delay for DB10379
+TK1015,9810268772,DB10392,general,resolved,2026-11-26T20:24:00,Customer inquired about general for DB10392
+TK1016,9810572299,DB10405,delivery_delay,resolved,2026-11-09T11:10:00,Customer inquired about delivery delay for DB10405
+TK1017,9810155239,DB10418,general,resolved,2026-11-27T20:49:00,Customer inquired about general for DB10418
+TK1018,9810308161,DB10431,damaged_item,resolved,2026-11-08T21:03:00,Customer inquired about damaged item for DB10431
+TK1019,9810491204,DB10444,damaged_item,open,2026-11-12T18:57:00,Customer inquired about damaged item for DB10444
+TK1020,9810145971,DB10457,delivery_delay,open,2026-11-12T19:09:00,Customer inquired about delivery delay for DB10457
+TK1021,9810808633,DB10470,address_change,open,2026-11-13T19:42:00,Customer inquired about address change for DB10470
+TK1022,9810294259,DB10483,general,resolved,2026-11-09T18:22:00,Customer inquired about general for DB10483
+TK1023,9810463400,DB10496,address_change,resolved,2026-11-04T17:24:00,Customer inquired about address change for DB10496
+TK1024,9810370720,DB10509,address_change,resolved,2026-11-10T08:04:00,Customer inquired about address change for DB10509
+TK1025,9810085729,DB10522,delivery_delay,resolved,2026-11-26T20:12:00,Customer inquired about delivery delay for DB10522
+TK1026,9810753025,DB10535,delivery_delay,resolved,2026-11-07T21:38:00,Customer inquired about delivery delay for DB10535
+TK1027,9810111216,DB10548,damaged_item,open,2026-11-17T10:15:00,Customer inquired about damaged item for DB10548
+TK1028,9810704368,DB10561,damaged_item,open,2026-11-18T09:27:00,Customer inquired about damaged item for DB10561
+TK1029,9810129752,DB10574,general,open,2026-11-26T14:33:00,Customer inquired about general for DB10574
+TK1030,9810053291,DB10587,refund_query,resolved,2026-11-01T14:09:00,Customer inquired about refund query for DB10587
+TK1031,9810000000,DB10600,refund_query,resolved,2026-11-03T09:14:00,Customer inquired about refund query for DB10600
+TK1032,9810732172,DB10613,damaged_item,resolved,2026-11-10T17:24:00,Customer inquired about damaged item for DB10613
+TK1033,9810593152,DB10626,damaged_item,resolved,2026-11-27T12:22:00,Customer inquired about damaged item for DB10626
+TK1034,9810199262,DB10639,general,open,2026-11-05T12:17:00,Customer inquired about general for DB10639
+TK1035,9810034755,DB10652,delivery_delay,resolved,2026-11-09T20:00:00,Customer inquired about delivery delay for DB10652
+TK1036,9810215481,DB10665,refund_query,resolved,2026-11-02T20:26:00,Customer inquired about refund query for DB10665
+TK1037,9810085729,DB10678,refund_query,open,2026-11-19T17:24:00,Customer inquired about refund query for DB10678
+TK1038,9810797048,DB10691,general,open,2026-11-06T18:47:00,Customer inquired about general for DB10691
+TK1039,9810393890,DB10704,damaged_item,open,2026-11-14T10:39:00,Customer inquired about damaged item for DB10704
+TK1040,9810762293,DB10717,delivery_delay,resolved,2026-11-19T22:14:00,Customer inquired about delivery delay for DB10717
+TK1041,9810683515,DB10730,general,open,2026-11-12T19:30:00,Customer inquired about general for DB10730
+TK1042,9810006951,DB10743,delivery_delay,resolved,2026-11-28T08:32:00,Customer inquired about delivery delay for DB10743
+TK1043,9810674247,DB10756,damaged_item,resolved,2026-11-02T21:07:00,Customer inquired about damaged item for DB10756
+TK1044,9810071827,DB10769,delivery_delay,resolved,2026-11-16T09:33:00,Customer inquired about delivery delay for DB10769
+TK1045,9810653394,DB10782,refund_query,resolved,2026-11-18T15:15:00,Customer inquired about refund query for DB10782
+TK1046,9810373037,DB10795,address_change,resolved,2026-11-05T21:10:00,Customer inquired about address change for DB10795
+TK1047,9810224749,DB10808,address_change,open,2026-11-24T21:12:00,Customer inquired about address change for DB10808
+TK1048,9810468034,DB10821,address_change,open,2026-11-11T20:43:00,Customer inquired about address change for DB10821
+TK1049,9810681198,DB10834,damaged_item,resolved,2026-11-17T09:44:00,Customer inquired about damaged item for DB10834
+TK1050,9810790097,DB10847,refund_query,open,2026-11-14T14:22:00,Customer inquired about refund query for DB10847
+TK1051,9810704368,DB10860,general,resolved,2026-11-10T14:03:00,Customer inquired about general for DB10860
+TK1052,9810727538,DB10873,address_change,open,2026-11-13T19:43:00,Customer inquired about address change for DB10873
+TK1053,9810512057,DB10886,refund_query,resolved,2026-11-22T18:22:00,Customer inquired about refund query for DB10886
+TK1054,9810722904,DB10899,refund_query,resolved,2026-11-01T09:54:00,Customer inquired about refund query for DB10899
+TK1055,9810062559,DB10912,general,resolved,2026-11-09T13:24:00,Customer inquired about general for DB10912
+TK1056,9810199262,DB10925,delivery_delay,resolved,2026-11-22T19:58:00,Customer inquired about delivery delay for DB10925
+TK1057,9810062559,DB10938,damaged_item,resolved,2026-11-17T20:47:00,Customer inquired about damaged item for DB10938
+TK1058,9810551446,DB10951,address_change,resolved,2026-11-09T12:25:00,Customer inquired about address change for DB10951
+TK1059,9810155239,DB10964,address_change,resolved,2026-11-15T18:45:00,Customer inquired about address change for DB10964
+TK1060,9810695100,DB10977,address_change,open,2026-11-12T20:12:00,Customer inquired about address change for DB10977

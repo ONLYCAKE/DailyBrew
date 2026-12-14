@@ -1,0 +1,71 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew, 200 ml x 6 pack",
+  "tagline": "Smooth, slow-steeped black cold brew ready to pour over ice.",
+  "price": 540,
+  "mrp": 600,
+  "currency": "INR",
+  "images": [],
+  "benefits": [
+    {
+      "title": "Slow-Steeped Smoothness",
+      "description": "Crafted with a gentle cold-extraction process for a clean, low-bitterness finish."
+    },
+    {
+      "title": "Ready in Seconds",
+      "description": "Pre-brewed 200 ml bottles mean no equipment, no grinding, and no waiting."
+    },
+    {
+      "title": "Balanced Caffeine",
+      "description": "Each 200 ml bottle contains about 150 mg of caffeine for steady focus."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% roasted Arabica coffee"
+  ],
+  "howToServe": [
+    "Keep refrigerated at 2–6°C.",
+    "Shake gently and pour chilled over ice.",
+    "Enjoy black or top with milk or water to taste."
+  ],
+  "faqs": [
+    {
+      "q": "How should I store Classic Cold Brew?",
+      "a": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "q": "How much caffeine is in each bottle?",
+      "a": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine."
+    },
+    {
+      "q": "Does it contain added sugar?",
+      "a": "No, our Classic Cold Brew is unsweetened so you can enjoy it black or customize it."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviews": {
+    "average": 4.6,
+    "count": 128,
+    "items": [
+      {
+        "name": "Asha R. (Demo)",
+        "rating": 5,
+        "text": "Super convenient for busy mornings. Tastes great over ice with a splash of milk."
+      },
+      {
+        "name": "Rohit K. (Demo)",
+        "rating": 5,
+        "text": "Clean, smooth flavor without the harshness of regular iced coffee."
+      },
+      {
+        "name": "Meera S. (Demo)",
+        "rating": 4,
+        "text": "Love the 200 ml bottle size—easy to carry to work."
+      }
+    ]
+  }
+}

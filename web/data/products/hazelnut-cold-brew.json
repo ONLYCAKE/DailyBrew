@@ -1,0 +1,72 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "tagline": "Velvety cold brew infused with a warm, roasted hazelnut aroma.",
+  "price": 590,
+  "mrp": 650,
+  "currency": "INR",
+  "images": [],
+  "benefits": [
+    {
+      "title": "Nutty, Dessert-Like Aroma",
+      "description": "Roasted hazelnut notes pair naturally with our smooth cold-brewed coffee base."
+    },
+    {
+      "title": "Great With Milk",
+      "description": "Blends effortlessly with dairy or oat milk for a café-style iced hazelnut latte."
+    },
+    {
+      "title": "Grab-and-Go Bottles",
+      "description": "Six 200 ml bottles chilled and ready whenever you want a refreshing cup."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "Roasted Arabica coffee",
+    "Natural hazelnut flavoring (check packaging for allergen details)"
+  ],
+  "howToServe": [
+    "Chill at 2–6°C before opening.",
+    "Pour 200 ml over ice cubes.",
+    "Add cold milk or oat milk for a creamy hazelnut latte."
+  ],
+  "faqs": [
+    {
+      "q": "Is Hazelnut Cold Brew sweetened?",
+      "a": "It has a subtly aromatic hazelnut profile without heavy syrup sweetness."
+    },
+    {
+      "q": "Can I drink it with milk?",
+      "a": "Yes, Hazelnut Cold Brew pairs especially well with chilled milk or plant-based milk."
+    },
+    {
+      "q": "Where can I check allergen information?",
+      "a": "Exact ingredient and allergen details are printed on each product package."
+    },
+    {
+      "q": "Once opened, how long does it stay fresh?",
+      "a": "Keep refrigerated at 2–6°C and finish within 7 days of opening."
+    }
+  ],
+  "reviews": {
+    "average": 4.7,
+    "count": 94,
+    "items": [
+      {
+        "name": "Vikram P. (Demo)",
+        "rating": 5,
+        "text": "The hazelnut aroma is spot on and not overly sweet."
+      },
+      {
+        "name": "Ananya M. (Demo)",
+        "rating": 5,
+        "text": "My go-to afternoon drink with oat milk and ice."
+      },
+      {
+        "name": "Karan D. (Demo)",
+        "rating": 4,
+        "text": "Smooth cold brew with a nice nutty finish."
+      }
+    ]
+  }
+}

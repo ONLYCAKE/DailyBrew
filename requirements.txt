@@ -1,0 +1,8 @@
+# BM25 retrieval for selecting top relevant knowledge-base entries (Part B)
+rank_bm25
+
+# Load environment variables from .env (API keys, provider config, evaluation settings)
+python-dotenv
+
+# Official Google Gemini Python SDK
+google-genai
